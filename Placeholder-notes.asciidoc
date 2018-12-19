@@ -1,3 +1,5 @@
+see https://media.readthedocs.org/pdf/panoptes-python-client/latest/panoptes-python-client.pdf
+
 **Command to update metadata:**
 
 https://drive.google.com/file/d/1jZ1mT7Ed-FvQfJL7U2tJDbUATPq_FdMz/view?usp=sharing
