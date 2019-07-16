@@ -7,8 +7,6 @@ https://drive.google.com/file/d/1jZ1mT7Ed-FvQfJL7U2tJDbUATPq_FdMz/view?usp=shari
 **Command to link subjects to a new subject set:**
 
 panoptes subject-set add-subjects --help
-
-# so add subjects to a new subject
 panoptes subject-set add-subjects $NEW_SUBJECT_SET_ID $SUBJECT_ID_1 $SUBJECT_ID_2
 
 cat subjects2link.csv | xargs panoptes subject-set add-subjects 15193
