@@ -11,6 +11,8 @@ panoptes subject-set add-subjects $NEW_SUBJECT_SET_ID $SUBJECT_ID_1 $SUBJECT_ID_
 
 cat subjects2link.csv | xargs panoptes subject-set add-subjects 15193
 
+Note 1: any classifications the subject already received in that workflow will remain associated w/ that subject. ( classification are per subject per workflow (it doesn’t matter how sets are wired up))
+
 Note: not recommended to remove subjects:
 
 panoptes subject-set remove-subjects --help
